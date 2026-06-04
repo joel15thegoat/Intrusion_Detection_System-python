@@ -1,4 +1,4 @@
-#nids_live_capture v2 
+#ids_live_capture v2 
 """Live IDS capture with rule file and report export.
 - Load detection rules from JSON/YAML file (trusted IPs, signatures)."""
 import argparse
